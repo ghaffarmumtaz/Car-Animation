@@ -1,0 +1,182 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.sky {
+  height: 40vh;
+  width:100%;
+  background:url('skyy.jpeg');
+  position: absolute;
+  background-size: cover;
+  top: 10px;
+}
+
+.trees {
+    height: 40vh;
+    width: 100%;
+    background-image: url(tree-fotor-20251006105926.png);
+    background-size: contain;
+    position: relative;
+    top: 30vh;
+}
+
+.track {
+    height: 30vh;
+    width: 800vw;
+    background-image: url(road1.jpeg);
+    
+    position: absolute;
+    top: 70vh;
+    animation: carMove linear 6s infinite;
+}
+
+@keyframes carMove{
+    100%{
+        transform: translateX(-500vw);
+    }
+}
+
+.car {
+    height: 300px;
+    width: 650px;
+    background-image: url(car22_cleanup.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    animation: carTranslate linear 3s infinite alternate;
+    margin-top: 10%;
+}
+
+.leftWhell img {
+    width: 100px;
+    height: 100px;
+    position: relative;
+    background-repeat: no-repeat;
+    bottom: -200px;
+    left: 425px;
+    animation: whellrotation linear 2s infinite;
+}
+
+.rightWhell img {
+    width: 100px;
+    height: 100px;
+    position: relative;
+    background-repeat: no-repeat;
+    bottom: -90px;
+    left: 120px;
+    animation: whellrotation linear 2s infinite;
+}
+
+@keyframes whellrotation{
+    100%{
+        transform: rotate(1470deg);
+    }
+    
+} 
+
+ @keyframes carTranslate{
+    50% {
+        transform: translate(30vw);
+    }
+    75%{
+        transform: translate(40vw);
+    }
+    100%{
+       transform: translate(60vw); 
+    }
+ }
+
+ .bike{
+    margin-left: 30vh;
+    display: block;
+    animation: bikeTranslation linear 7s infinite;
+    
+ }
+
+  @keyframes bikeTranslation{
+    50%{
+       transform: translate(50vw); 
+    }
+    100%{
+        transform: translate(100vw);
+    }
+ }
+
+ /* Default (Desktop) styles aapke paas already hain */
+
+/* Tablet view */
+@media (max-width: 1024px) {
+  .car {
+    height: 200px;
+    width: 400px;
+    margin-top: 15%;
+    background-size: contain;
+  }
+
+  .leftWhell img, .rightWhell img {
+    width: 70px;
+    height: 70px;
+  }
+
+  .leftWhell img {
+    left: 260px;
+    bottom: -140px;
+  }
+
+  .rightWhell img {
+    left: 80px;
+    bottom: -60px;
+  }
+
+  .track {
+    height: 20vh;
+  }
+
+  .bike img {
+    width: 180px;
+  }
+}
+
+/* Mobile view */
+@media (max-width: 600px) {
+  .sky {
+    height: 30vh;
+  }
+
+  .trees {
+    height: 25vh;
+    top: 20vh;
+    background-size: cover;
+  }
+
+  .track {
+    height: 30vh;
+    top: 45vh;
+  }
+
+  .car {
+    height: 120px;
+    width: 220px;
+    margin-top: 20%;
+    background-size: contain;
+  }
+
+  .leftWhell img, .rightWhell img {
+    width: 30px;
+    height: 30px;
+  }
+
+  .leftWhell img {
+    left: 130px;
+    bottom: -60px;
+  }
+
+  .rightWhell img {
+    left: 38px;
+    bottom: -30px;
+  }
+
+  .bike img {
+    width: 120px;
+  }
+}
